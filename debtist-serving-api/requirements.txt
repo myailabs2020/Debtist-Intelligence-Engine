@@ -1,0 +1,14 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+pydantic>=2.0
+pydantic-settings
+feast>=0.36.0
+pandas
+mlflow>=2.7
+scikit-learn
+catboost
+joblib
+prometheus-fastapi-instrumentator 
+cachetools  
+tenacity  
+onnxruntime>=1.16.0

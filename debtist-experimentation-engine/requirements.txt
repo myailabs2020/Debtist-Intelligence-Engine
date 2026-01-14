@@ -1,0 +1,8 @@
+mmh3>=3.0.0
+pydantic>=2.0
+pyyaml
+pytest
+google-cloud-bigquery>=3.0.0
+watchdog>=3.0.0  
+tenacity        
+prometheus_client

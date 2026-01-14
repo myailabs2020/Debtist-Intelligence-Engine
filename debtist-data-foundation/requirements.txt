@@ -1,0 +1,5 @@
+feast[gcp,redis]==0.36.0
+google-cloud-bigquery
+pandas
+pytest
+terraform-local # Optional for local infra testing

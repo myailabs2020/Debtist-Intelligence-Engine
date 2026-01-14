@@ -1,0 +1,10 @@
+project: debtist_ai_platform
+registry: gs://debtist-feast-registry-eu/registry.db
+provider: gcp
+offline_store:
+  type: bigquery
+  dataset: debtist_feast_metadata
+online_store:
+  type: redis
+  connection_string: "redis_host:6379"
+entity_key_serialization_version: 2

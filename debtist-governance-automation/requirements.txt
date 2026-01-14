@@ -1,0 +1,8 @@
+apache-airflow>=2.7.0
+evidently>=0.4.0
+google-cloud-bigquery
+google-cloud-storage
+redis
+pydantic-settings
+requests
+slack-sdk 

@@ -1,0 +1,11 @@
+experiments:
+  - id: "exp_2023_10_de_letter_reduction"
+    name: "Germany B2C Small Amount Letter Skip"
+    salt: "salty_pretzels_v1"
+    is_active: true
+    target_countries: ["DE"]
+    target_segments: ["B2C"]
+    min_risk_decile: 8 # Only target high-risk (Decile 8, 9, 10) likely to default anyway
+    variants:
+      control: 95.0  # Send Letter (Standard)
+      treatment_skip: 5.0 # Skip Letter (Save Cost)
